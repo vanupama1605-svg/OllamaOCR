@@ -1,0 +1,2 @@
+# OllamaOCR
+Ollama OCR App
